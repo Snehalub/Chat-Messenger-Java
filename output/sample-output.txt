@@ -1,0 +1,24 @@
+=== Server Terminal ===
+$ java -cp src ChatServer
+Server application is running...
+Server is waiting at port 2100
+Client request gets accepted succesfully
+-------------------------------------------
+--------- Marvellous Chat Server ----------
+-------------------------------------------
+Client says : Hello Server!
+Enter message for client : 
+Hello Client! Connection verified.
+
+=== Client Terminal ===
+$ java -cp src ChatClient
+Client application is running...
+Connection is succesful with server
+-------------------------------------------
+--------- Marvellous Chat Client ----------
+-------------------------------------------
+Enter message for server : 
+Hello Server!
+Server says : Hello Client! Connection verified.
+Enter message for server : 
+end
