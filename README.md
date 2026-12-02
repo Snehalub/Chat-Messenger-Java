@@ -39,9 +39,9 @@ Chat-Messenger-Java/
 │
 ├── screenshots/
 │   ├── README.md
-│   ├── server-output.png      (add your screenshot)
-│   ├── client-output.png      (add your screenshot)
-│   └── chat-demo.png          (add your screenshot)
+│   ├── server-output.png
+│   ├── client-output.png
+│   └── chat-demo.png
 │
 ├── output/
 │   └── sample-output.txt
@@ -98,47 +98,31 @@ javac -version
 
 ## Output Screenshots
 
-> Capture actual screenshots while running the server and client terminals and save them in the [`screenshots/`](screenshots/README.md) directory using the filenames below.
+The following screenshots demonstrate the application running in the Windows command-line terminal.
 
-### Server Output
+### 1. Server Output
+
+Shows the server starting successfully and accepting client connections.
+
 ![Server Output](screenshots/server-output.png)
 
-### Client Output
+### 2. Client Output
+
+Shows the client connecting to the server and exchanging messages.
+
 ![Client Output](screenshots/client-output.png)
 
-### Chat Demo (Server & Client Exchange)
+### 3. Chat Demonstration
+
+Shows the two-way communication between the server and client.
+
 ![Chat Demo](screenshots/chat-demo.png)
 
 ## Sample Output
 
-See [`output/sample-output.txt`](output/sample-output.txt) for the full sample transcript.
+A sample execution of the application is available here:
 
-**Server Terminal:**
-```text
-Server application is running...
-Server is waiting at port 2100
-Client request gets accepted succesfully
--------------------------------------------
---------- Marvellous Chat Server ----------
--------------------------------------------
-Client says : Hello Server!
-Enter message for client : 
-Hello Client! Connection verified.
-```
-
-**Client Terminal:**
-```text
-Client application is running...
-Connection is succesful with server
--------------------------------------------
---------- Marvellous Chat Client ----------
--------------------------------------------
-Enter message for server : 
-Hello Server!
-Server says : Hello Client! Connection verified.
-Enter message for server : 
-end
-```
+[View Sample Output](output/sample-output.txt)
 
 ## Future Improvements
 
